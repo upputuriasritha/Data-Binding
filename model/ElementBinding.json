@@ -1,0 +1,14 @@
+{
+    "data":[
+        {"department":"HR",
+        "employees":[{"name":"Don joe"},{"name":"Startk"}]
+        },
+        {"department":"Finance",
+        "employees":[{"name":"Ram"},{"name":"Shyam"},{"name":"Mohan"}]
+    },
+        {"department":"IT",
+        "employees":[{"name":"Amit"},{"name":"Sumit"},{"name":"Rohit"}]
+        }
+        
+    ]
+}

@@ -1,0 +1,24 @@
+<mvc:View
+    controllerName="ui5.trail.databinding.controller.ElementBinding"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core">
+    
+<Panel id="_IDGenPanel1" headerText="ElementBinding" class="sapUiResponsiveContentPadding" expanded="true"
+           expandable="true" width="100%">
+    <content>
+        <ComboBox id="_IDGenComboBox" items="{/data}" selectionChange="onSelectionChange">
+            <items>
+                <core:Item id="_IDGenItem"  text="{department}"/>
+            </items>
+        </ComboBox>
+        <List id="idEmployeesList" headerText="Students from Department" items="{employees}">
+            <items>
+                <StandardListItem id="_IDGenStandardListItem2" title="{name}" />
+            </items>
+        </List>
+    </content>
+</Panel>
+</mvc:View>

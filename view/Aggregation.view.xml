@@ -1,0 +1,24 @@
+<mvc:View controllerName="ui5.trail.databinding.controller.Aggregation"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form">
+    <Page id="page" title="{i18n>title}">
+   
+    <Panel id="_IDGenPanel" headerText="Aggregation Binding" width="100%"
+                   class="sapUiResponsiveContentPadding" expand="true" expandable="true">
+                     <content>
+                            <f:SimpleForm id="_IDGenSimpleForm1" layout="ResponsiveGridLayout">
+                            <f:content>
+                                 <List id="_IDGenList" headerText="Compaines" items="{/companies}">
+                                 <items>
+                                     <StandardListItem id="_IDGenStandardListItem" title="{name}" description="{Country}:{city}" infoState="{Status}" info="Status:{Status}"/>
+                                 </items>
+                                 </List>
+                            </f:content>
+                            </f:SimpleForm>
+                            <mvc:XMLView id="idXMLView4" viewName="ui5.trail.databinding.view.ElementBinding"/>
+                            <mvc:XMLView id="idXMLView5" viewName="ui5.trail.databinding.view.DataType"/>
+                     </content>
+              </Panel>
+    </Page>
+</mvc:View>

@@ -1,0 +1,23 @@
+{
+    "companies":
+               [
+                    {
+                        "name":"Google",
+                    "Country":"India",
+                        "city":"Hyderabad",
+                        "Status":"Success"
+                    },
+                    {
+                        "name":"Microsoft",
+                        "Country":"India",
+                        "city":"Bangalore",
+                        "Status":"Warning"
+                    },
+                    {
+                        "name":"Apple",
+                        "Country":"India",
+                        "city":"Chennai",
+                        "Status":"Error"
+                    }
+                ]
+}

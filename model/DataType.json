@@ -1,0 +1,11 @@
+{
+  "employee": {
+    "Name": "ASRITHA",
+    "Age": 24,
+    "Department": "AI",
+    "Phone": "9573204291",
+    "Salary": 45000.00,
+    "DOB": "2001-06-15",
+    "Pincode": "522017"
+  }
+}
