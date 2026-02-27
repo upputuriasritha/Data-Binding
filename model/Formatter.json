@@ -1,0 +1,11 @@
+{
+    "carriers": [
+ 
+        {"carrId":"AA","name":"American Airlines","Currency":"USD","connId":"0017","cityfrom":"New York","cityto":"San Francisco","Price":5000,"seatMax":180,"seatBooked":120},
+        {"carrId":"Az","name":"Alitalia","Currency":"EUR","connId":"0018","cityfrom":"Rome","cityto":"Frankfurt","Price":3000,"seatMax":150,"seatBooked":90},
+        {"carrId":"JL","name":"Japan Airlines","Currency":"JPY","connId":"0017","cityfrom":"Tokyo","cityto":"Frankfurt","Price":7000,"seatMax":200,"seatBooked":150},
+        {"carrId":" DL","name":"Delta Airlines","Currency":"USD","connId":"0467","cityfrom":"Frankfurt","cityto":"Berlin","Price":2000,"seatMax":100,"seatBooked":80}
+    
+    ]
+
+}

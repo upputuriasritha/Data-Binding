@@ -9,6 +9,5 @@
         {"department":"IT",
         "employees":[{"name":"Amit"},{"name":"Sumit"},{"name":"Rohit"}]
         }
-        
     ]
-}
+}     

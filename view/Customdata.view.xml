@@ -1,0 +1,26 @@
+<mvc:View
+    controllerName="ui5.trail.databinding.controller.Customdata"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Panel  headerText="Custom DataType Binding" width="100%"
+            class="sapUiResponsiveContentPadding" expand="true" expandable="true">
+        <content>
+
+            <VBox class="sapUiSmallMargin">
+
+                <Label text="Employee ID" />
+
+                <Input value="{
+                       path: 'emp>/employee/empId',
+                       type: 'ui5.trail.databinding.types.EMPID'}" />
+
+                <Label text="Name" />
+                <Input value="{emp>/employee/name}" />
+
+            </VBox>
+
+        </content>
+    </Panel>
+
+</mvc:View>

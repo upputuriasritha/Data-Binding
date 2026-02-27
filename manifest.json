@@ -21,13 +21,13 @@
         "type": "OData",
         "settings": {
           "annotations": [],
-          "localUri": "localService/mainService/metadata.xml",
+          "localUri": "localService/mainService/metadata.xml", 
           "odataVersion": "2.0"
         }
       }
     }
   },
-  "sap.ui": {
+  "sap.ui": {   
     "technology": "UI5",
     "icons": {
       "icon": "",

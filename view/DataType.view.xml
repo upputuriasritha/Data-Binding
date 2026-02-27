@@ -4,91 +4,47 @@
     xmlns="sap.m">
 
     <Panel id="_IDGenPane" headerText="DataType Binding" width="100%"
-                   class="sapUiResponsiveContentPadding" expand="true" expandable="true">
-    <VBox id="_IDGenVBox" class="sapUiSmallMargin">
-
-        <Label id="_IDGenLabel" text="Name" />
-        <Input id="_IDGenInput1"
-            value="{
-                path: '/employee/Name',
-                type: 'sap.ui.model.type.String',
-                constraints: {
-                    minLength: 3,
-                    search: '^[A-Za-z ]+$'
-                }
-            }" />
-
-        <Label id="_IDGenLabel1" text="Age" />
-        <Input id="_IDGenInput2"
-            value="{
-                path: '/employee/Age',
-                type: 'sap.ui.model.type.Integer',
-                constraints: {
-                    minimum: 18,
-                    maximum: 60
-                }
-            }" />
-
-        <Label id="_IDGenLabel2" text="Department" />
-        <Input id="_IDGenInput3"
-            value="{
-                path: '/employee/Department',
-                type: 'sap.ui.model.type.String',
-                constraints: {
-                    minLength: 2,
-                    maxLength: 20,
-                    search: '^[A-Za-z ]+$'
-                }
-            }" />
-
-        <Label id="_IDGenLabel3" text="Phone Number" />
-        <Input id="_IDGenInput4"
-            value="{
-                path: '/employee/Phone',
-                type: 'sap.ui.model.type.String',
-                constraints: {
-                    minLength: 10,
-                    maxLength: 10,
-                    search: '^[0-9]+$'
-                }
-            }" />
-
-        <Label id="_IDGenLabel4" text="Salary" />
-        <Input id="_IDGenInput5"
-            value="{
-                path: '/employee/Salary',
-                type: 'sap.ui.model.type.Float',
-                formatOptions: {
-                    minFractionDigits: 2,
-                    maxFractionDigits: 2
-                },
-                constraints: {
-                    minimum: 0
-                }
-            }" />
-
-        <Label id="_IDGenLabel5" text="Date of Birth" />
-        <DatePicker id="_IDGenDatePicker"
-            value="{
-                path: '/employee/DOB',
-                type: 'sap.ui.model.type.Date',
-                formatOptions: {
-                    pattern: 'dd-MM-yyyy'
-                }
-            }" />
-
-        <Label id="_IDGenLabel6" text="Pincode" />
-        <Input id="_IDGenInput6"
-            value="{
-                path: '/employee/Pincode',
-                type: 'sap.ui.model.type.String',
-                constraints: {
-                    minLength: 6,
-                    maxLength: 6,
-                    search: '^[0-9]+$'
-                }
-            }" />
-
-    </VBox>
+            class="sapUiResponsiveContentPadding" expand="true" expandable="true">
+       <content>
+            <Label id="FirstName" text="First Name"/>
+            <Input id="idInputFname"
+                 value="{/employee/firstName}">
+            </Input>
+            <Label id="LastName" text="Last Name"/>
+            <Input id="idInputLname"
+                 value="{/employee/lastName}">
+            </Input>
+            <Label id="salary" text="Salary"/>
+            <Input id="idInputsalary"
+                  value="{path: '/employee/salary',
+                           type: 'sap.ui.model.type.Float',
+                           formatOptions: {minFractionDigits:2 ,maxFractionDigits:2},
+                           constraints: {minimum: 0 , maximum: 1000000} 
+                         }">
+            </Input>
+            <Label id="age" text="Age"/>
+            <Input id="idInputage"
+                  value="{path: '/employee/age',
+                           type: 'sap.ui.model.type.Integer',
+                           formatOptions: {groupingEnabled:true ,groupingSeparator:','},
+                           constraints: {minimum: 0 , maximum: 10000} 
+                        }">
+            </Input>
+            <Label id="DOB" text="Date Of Birth"/>
+            <DatePicker id="idInputDOB"
+                  value="{path: '/employee/DateofBirth',
+                           type: 'sap.ui.model.type.Date',
+                           formatOptions: {Source: {Pattern: 'yyyy/MM/dd' }, style: 'medium'}
+                        }">
+            </DatePicker>
+            <Label id="role" text="Role"/>
+            <Input id="idInputrole"
+                  value="{path: '/employee/Role',
+                           type: 'sap.ui.model.type.String',
+                           formatOptions: {minLength: 1,maxLength: 20},
+                           constraints: {startsWith: 'a' , endsWith:'a'} 
+                        }">
+            </Input>
+       </content>
     </Panel>
 </mvc:View>

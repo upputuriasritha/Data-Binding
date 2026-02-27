@@ -7,7 +7,7 @@ sap.ui.define([
     return Controller.extend("ui5.trail.databinding.controller.Aggregation", {
         onInit() {
 
-             var oModel = new JSONModel();
+                var oModel = new JSONModel();
                 oModel.loadData("../model/Aggregation.json");
                 this.getView().setModel(oModel);
         }

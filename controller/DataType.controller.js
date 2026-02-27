@@ -7,15 +7,25 @@ sap.ui.define([
     return Controller.extend("ui5.trail.databinding.controller.DataType", {
 
         onInit: function () {
+            
+
+            let oData ={
+                employee:{
+                    "firstName": "John",
+                    "lastName": "Doe",
+                    "age": 30,
+                    "salary": 50000.50,
+                    "DateofBirth": "20/5/2003",
+                    "Role": "software"
+                }
+            };
             var oModel = new JSONModel();
-            oModel.loadData("../model/DataType.json");
-            this.getView().setModel(oModel);
+              oModel.setData(oData);
+              this.getView().setModel(oModel);
+              sap.ui.getCore().getMessageManager().registerObject(this.getView(), true);
 
+        },
 
-            this._msgManager = sap.ui.getCore().getMessageManager();
-            this.getView().setModel(this._msgManager.getMessageModel(), "message");
-            this._msgManager.registerObject(this.getView(), true);
-        }
              
     });
 });

@@ -18,6 +18,8 @@
                             </f:SimpleForm>
                             <mvc:XMLView id="idXMLView4" viewName="ui5.trail.databinding.view.ElementBinding"/>
                             <mvc:XMLView id="idXMLView5" viewName="ui5.trail.databinding.view.DataType"/>
+                            <mvc:XMLView id="idXMLView6" viewName="ui5.trail.databinding.view.Customdata"/>
+                            <mvc:XMLView id="idXMLView7" viewName="ui5.trail.databinding.view.Formatter"/>
                      </content>
               </Panel>
     </Page>
