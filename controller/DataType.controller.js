@@ -15,7 +15,7 @@ sap.ui.define([
                     "lastName": "Doe",
                     "age": 30,
                     "salary": 50000.50,
-                    "DateofBirth": "20/5/2003",
+                    "DateofBirth": "2003/05/20",
                     "Role": "software"
                 }
             };

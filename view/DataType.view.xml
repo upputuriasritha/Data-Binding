@@ -34,7 +34,7 @@
             <DatePicker id="idInputDOB"
                   value="{path: '/employee/DateofBirth',
                            type: 'sap.ui.model.type.Date',
-                           formatOptions: {Source: {Pattern: 'yyyy/MM/dd' }, style: 'medium'}
+                           formatOptions: {source: {pattern: 'yyyy/MM/dd' }, style: 'medium'}
                         }">
             </DatePicker>
             <Label id="role" text="Role"/>

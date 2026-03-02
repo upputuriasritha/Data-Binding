@@ -1,0 +1,24 @@
+<mvc:View
+    controllerName="ui5.trail.databinding.controller.Localization"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form">
+
+    <Panel id="_IDGenPane1" headerText="Localization" width="100%"
+            class="sapUiResponsiveContentPadding" expand="true" expandable="true">
+
+    <f:SimpleForm layout="ResponsiveGridLayout">
+       <f:content>
+         <Label id="textfn" text= "{i18n>mainLabelFirstName}"/>
+         <Text id="textfm" text="{/employee/firstName}"/>
+
+         <Label id="textln" text= "{i18n>mainLabelLastName}"/>
+         <Text id="textlm" text="{/employee/lastName}"/>
+
+        <Label id="DOB1" text="{i18n>mainLabelDateOfBirth}"/>
+            <Text  text="{path: '/employee/DOB',
+                       type: 'sap.ui.model.type.Date', formatOptions: {source: { pattern: 'yyyy/MM/dd' }, style: 'medium' }}"/>
+       </f:content>
+    </f:SimpleForm>
+    </Panel>
+</mvc:View>

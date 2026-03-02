@@ -10,7 +10,7 @@
        <Panel id="_IDGenPanel2" headerText="Work with formatter function,sorting and calculated fields(optional)" 
           class="sapUiResponsiveContentPadding" expanded="true" expandable="true" width="100%">
     <content>
-        <Table id="_IDGenTable" items= "{path:'/carriers'}">
+        <Table id="_IDGenTable" items= "{path:'/carriers' , sorter:[{path:'carrId' , descending:false}]}">
         <columns>
             <Column id="_IDGenColumn"><header><Text id="_IDGenText1" text="Carrier"/></header></Column>
             <Column id="_IDGenColumn1"><header><Text id="_IDGenText2" text="Connection"/></header></Column>
@@ -20,7 +20,7 @@
             <Column id="_IDGenColumn5"><header><Text id="_IDGenText6" text="Test Field"/></header></Column>
             </columns>
             <items>
-            <ColumnListItem id="_IDGenColumnListItem">
+            <ColumnListItem id="_IDGenColumnListItem" >
                 <cells>
                     <Text id="_IDGenText7" text="{path:'carrId' ,  formatter:'.carrName'}"/>
                     <Text id="_IDGenText8" text="{connId}"/>

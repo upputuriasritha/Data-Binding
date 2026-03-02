@@ -20,6 +20,7 @@
                             <mvc:XMLView id="idXMLView5" viewName="ui5.trail.databinding.view.DataType"/>
                             <mvc:XMLView id="idXMLView6" viewName="ui5.trail.databinding.view.Customdata"/>
                             <mvc:XMLView id="idXMLView7" viewName="ui5.trail.databinding.view.Formatter"/>
+                            <mvc:XMLView id="idXMLView8" viewName="ui5.trail.databinding.view.Localization"/>
                      </content>
               </Panel>
     </Page>
